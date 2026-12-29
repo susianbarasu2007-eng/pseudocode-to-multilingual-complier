@@ -1,0 +1,6 @@
+{
+  "name": "Pseudocode to Multilingual Compiler",
+  "description": "Full six-phase pseudocode compiler converting algorithms into C, C++, Python, and Java with real execution, optimization, and automated diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
